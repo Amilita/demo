@@ -1,3 +1,4 @@
+console.log("JS is connected");
 const option3 = document.querySelector('.f3');
 const option1= document.querySelector('.f1');
 const option2 = document.querySelector('.f2');
@@ -12,18 +13,24 @@ function handleClick1() {
 }
 function handleClick2() {
     const next= document.createElement('a');
+    document.body.appendChild(next);
     next.className='next1';
     next.href='4th.html';
+    next.textContent='NEXT';
 }
 function handleClick3() {
     const next= document.createElement('a');
+    document.body.appendChild(next);
     next.className='next1';
     next.href='5th.html';
+    next.textContent='NEXT';
 }
 function handleClick4() {
     const next= document.createElement('a');
+    document.body.appendChild(next);
     next.className='next1';
     next.href='6th.html';
+    next.textContent='NEXT';
 }
 
 function change3() {
@@ -39,22 +46,179 @@ function change2() {
 function change4() {
     option4.className='wrong4';
 }
+if(option3){
 option3.addEventListener('click', ()=>{
     change3();
     handleClick1();
-} )
+} )}
+if(option1){
 option1.addEventListener('click', () => {
     change3();
     change1();
     handleClick1();
-})
+})}
+if(option2){
 option2.addEventListener('click', () => {
     change3();
     change2();
     handleClick1();
-})
+})}
+if(option4){
 option4.addEventListener('click', () => {
     change3();
     change4();
     handleClick1();
-})
+})}
+
+const options1 = document.querySelector('.s1');
+const options2= document.querySelector('.s2');
+const options3 = document.querySelector('.s3');
+const options4= document.querySelector('.s4');
+
+function changes1() {
+    options1.className = 'right1';}
+function changes2() {
+    options2.className = 'wrong2';
+    
+}
+function changes3() {
+    options3.className='wrong3';
+}
+function changes4() {
+    options4.className='wrong4';
+}
+if (options1) {
+options1.addEventListener('click', () =>{
+    console.log('hi');
+    changes1();
+    handleClick2();
+})}
+if(options2){
+options2.addEventListener('click', () =>{
+    changes1();
+    changes2();
+    handleClick2();})}
+if(options3){
+options3.addEventListener('click', () =>{
+    changes1();
+    changes3();
+    handleClick2();})}
+if(options4){
+options4.addEventListener('click', () =>{
+    changes1();
+    changes4();
+    handleClick2();})}
+
+
+const optionss1 = document.querySelector('.t1');
+const optionss2= document.querySelector('.t2');
+const optionss3 = document.querySelector('.t3');
+const optionss4= document.querySelector('.t4');
+
+function changess1() {
+    optionss1.className = 'right1';
+}
+function changess2() {
+    optionss2.className = 'wrong2';
+}
+function changess3() {
+    optionss3.className='wrong3';
+}
+function changess4() {
+    optionss4.className='wrong4';
+}
+
+if (optionss1) {
+optionss1.addEventListener('click', () =>{
+    changess1();
+    handleClick3();
+})}
+if(optionss2){
+optionss2.addEventListener('click', () =>{
+    changess1();
+    changess2();
+    handleClick3();})}
+if(optionss3){
+optionss3.addEventListener('click', () =>{
+    changess1();
+    changess3();
+    handleClick3();})}
+if(optionss4){
+optionss4.addEventListener('click', () =>{
+    changess1();
+    changess4();
+    handleClick3();})}
+
+const optionsss1 = document.querySelector('.o1');
+const optionsss2= document.querySelector('.o2');
+const optionsss3 = document.querySelector('.o3');
+const optionsss4= document.querySelector('.o4');
+
+function changesss1() {
+    optionsss1.className = 'wrong1';
+}
+function changesss2() {
+    optionsss2.className = 'right2';
+}
+function changesss3() {
+    optionsss3.className='wrong3';
+}
+function changesss4() {
+    optionsss4.className='wrong4';
+}
+if (optionsss1) {
+optionsss1.addEventListener('click', () =>{
+    changesss1();
+    changesss2();
+    handleClick4();
+})}
+if(optionsss2){
+optionsss2.addEventListener('click', () =>{
+    changesss2();
+    handleClick4();})}
+if(optionsss3){
+optionsss3.addEventListener('click', () =>{
+    changesss1();
+    changesss2();
+    handleClick4();})}
+if(optionsss4){
+optionsss4.addEventListener('click', () =>{
+    changesss2();
+    changesss4();
+    handleClick4();})}
+
+const optionssss1 = document.querySelector('.i1');
+const optionssss2= document.querySelector('.i2');
+const optionssss3 = document.querySelector('.i3');
+const optionssss4= document.querySelector('.i4');
+
+function changessss1() {
+    optionssss1.className = 'right1';
+}
+function changessss2() {
+    optionssss2.className = 'wrong2';
+}
+function changessss3() {
+    optionssss3.className='wrong3';
+}
+function changessss4() {
+    optionssss4.className='wrong4';
+}
+if (optionssss1) {
+optionssss1.addEventListener('click', () =>{
+    changessss1();
+})}
+if(optionssss2){
+optionssss2.addEventListener('click', () =>{
+    changessss1();
+    changessss2();})}
+if(optionssss3){
+optionssss3.addEventListener('click', () =>{
+    changessss1();
+    changessss3();
+})}
+if(optionssss4){
+optionssss4.addEventListener('click', () =>{
+    changessss1();
+    changessss4();
+    })}

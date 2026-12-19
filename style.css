@@ -284,6 +284,36 @@ position:absolute;
     border: none;
 
 }
+.wrong3{
+    position:absolute;
+    top:60%;
+    left:20%;
+    font-size: 190%;
+    color: whitesmoke;
+    border-radius: 15%;
+    border: none;
+    background-color: red;
+}
+.right1{
+    background-color: green;
+    position:absolute;
+    top:40%;
+    left:20%;
+    font-size: 190%;
+    color: whitesmoke;
+    border-radius: 15%;
+    border: none;
+}
+.right2{
+    background-color:green;
+    position:absolute;
+    top:40%;
+    left:70%;
+    font-size: 190%;
+    color: whitesmoke;
+    border-radius: 15%;
+    border: none;
+}
 .next1{
     background-color: aqua;
     position: absolute;
