@@ -37,7 +37,7 @@ h2{
     position: absolute;
     top:20%;
     text-align: center;
-    left:34%;
+    left:20%;
     font-size: 220%;
 
 }
@@ -317,7 +317,24 @@ position:absolute;
 .next1{
     background-color: aqua;
     position: absolute;
-    top:70%;
-    right:30%;
-    color: wheat;
+    top:80%;
+    right:40%;
+    color: black;
+    font-size: 160%;
+}
+.result1{
+    background-color: aqua;
+    position: absolute;
+    top:80%;
+    right:40%;
+    color: black;
+    font-size: 160%;
+    text-decoration: none;
+}
+.final{
+    position: absolute;
+    top:45%;
+    left:48%;
+    font-size: 190%;
+    
 }

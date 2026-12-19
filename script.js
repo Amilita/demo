@@ -175,10 +175,11 @@ optionsss1.addEventListener('click', () =>{
 if(optionsss2){
 optionsss2.addEventListener('click', () =>{
     changesss2();
-    handleClick4();})}
+    handleClick4();
+    })}
 if(optionsss3){
 optionsss3.addEventListener('click', () =>{
-    changesss1();
+    changesss3();
     changesss2();
     handleClick4();})}
 if(optionsss4){
@@ -186,6 +187,13 @@ optionsss4.addEventListener('click', () =>{
     changesss2();
     changesss4();
     handleClick4();})}
+
+    function handle() {
+    const result= document.createElement('a');
+    document.body.appendChild(result);
+    result.className='result1';
+    result.href='result.html';
+    result.textContent='RESULT';}
 
 const optionssss1 = document.querySelector('.i1');
 const optionssss2= document.querySelector('.i2');
@@ -207,18 +215,22 @@ function changessss4() {
 if (optionssss1) {
 optionssss1.addEventListener('click', () =>{
     changessss1();
+    handle();
 })}
 if(optionssss2){
 optionssss2.addEventListener('click', () =>{
     changessss1();
-    changessss2();})}
+    changessss2();
+handle();})}
 if(optionssss3){
 optionssss3.addEventListener('click', () =>{
     changessss1();
     changessss3();
+    handle();;
 })}
 if(optionssss4){
 optionssss4.addEventListener('click', () =>{
     changessss1();
     changessss4();
+    handle();
     })}
