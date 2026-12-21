@@ -321,6 +321,7 @@ position:absolute;
     right:40%;
     color: black;
     font-size: 160%;
+    text-decoration: none;
 }
 .result1{
     background-color: aqua;

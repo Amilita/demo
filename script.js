@@ -31,6 +31,10 @@ function handleClick1() {
     next.className='next1';
     next.href='3rd.html';
     next.textContent='NEXT';
+    option1.disabled = true;
+    option2.disabled = true;
+    option3.disabled = true;
+    option4.disabled = true;
 
 }
 function handleClick2() {
@@ -39,6 +43,10 @@ function handleClick2() {
     next.className='next1';
     next.href='4th.html';
     next.textContent='NEXT';
+    options1.disabled = true;
+    options2.disabled = true;
+    options3.disabled = true;
+    options4.disabled = true;
 }
 function handleClick3() {
     const next= document.createElement('a');
@@ -46,6 +54,10 @@ function handleClick3() {
     next.className='next1';
     next.href='5th.html';
     next.textContent='NEXT';
+    optionss1.disabled = true;
+    optionss2.disabled = true;
+    optionss3.disabled = true;
+    optionss4.disabled = true;
 }
 function handleClick4() {
     const next= document.createElement('a');
@@ -53,6 +65,10 @@ function handleClick4() {
     next.className='next1';
     next.href='6th.html';
     next.textContent='NEXT';
+    optionsss1.disabled = true;
+    optionsss2.disabled = true;
+    optionsss3.disabled = true;
+    optionsss4.disabled = true;
 }
 
 function change3() {
@@ -224,7 +240,14 @@ if(optionsss4){
     document.body.appendChild(result);
     result.className='result1';
     result.href='result.html';
-    result.textContent='RESULT';}
+    result.textContent='RESULT';
+    optionssss1.disabled = true;
+    optionssss2.disabled = true;
+    optionssss3.disabled = true;
+    optionssss4.disabled = true;
+
+}
+
 
 //que 5
 const optionssss1 = document.querySelector('.i1');
