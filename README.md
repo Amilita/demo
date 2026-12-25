@@ -1,4 +1,4 @@
-# demo
-This is my first git repository
+# the quiz website
+The quiz app is built using javascript. 
 <br>
-author-amilita g
+This website check for your answers and scores you.
